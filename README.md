@@ -1,4 +1,4 @@
-# Loading Animation 2nd
+# Loading Animation 
 
 This project features a mesmerizing CSS-based loading animation consisting of concentric circles that rotate and change color.
 
@@ -18,3 +18,4 @@ Simply open the `index.html` file in any modern web browser to view the animatio
 ## Preview
 
 The animation displays a ring of small circles that move in a wave pattern while cycling through colors, creating a 3D rotating effect against a black background.
+
